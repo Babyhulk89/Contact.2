@@ -1,0 +1,31 @@
+body {
+	font-family: Arial, sans-serif;
+	padding: 20px;
+}
+
+form {
+	max-width: 500px;
+}
+
+div {
+	margin-bottom: 14px;
+}
+
+label {
+	display: inline-block;
+	width: 140px;
+}
+
+input {
+	padding: 6px;
+	width: 220px;
+}
+
+.error {
+	display: block;
+	color: red;
+	font-size: 0.9rem;
+	margin-left: 140px;
+	margin-top: 4px;
+	min-height: 1em;
+}
